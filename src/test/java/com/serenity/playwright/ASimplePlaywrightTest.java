@@ -21,5 +21,7 @@ public class ASimplePlaywrightTest {
 
         browser.close();
         playwright.close();
+        /*Hi
+        */
     }
 }
